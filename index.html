@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Biodata Form</title>
+</head>
+
+<body>
+
+    <div class="form-container">
+        <h1>Biodata Form</h1>
+        <p class="description">Please fill out this form carefully. All fields marked with * are required.</p>
+
+        <form action="#" method="post">
+            <div class="section-title">
+                <h3>Personal Information</h3>
+            </div>
+
+            <div class="form-group">
+                <label for="fullname">Full Name *</label><br>
+                <input type="text" id="fullname" name="fullname" required>
+            </div>
+
+            <div class="form-group">
+                <label for="dob">Date of Birth *</label><br>
+                <input type="date" id="dob" name="dob" required>
+            </div>
+
+            <div class="form-group">
+                <label for="gender">Gender *</label><br>
+                <select id="gender" name="gender" required>
+                    <option value="">Select gender</option>
+                    <option>Male</option>
+                    <option>Female</option>
+                    <option>Other</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="marital">Marital Status</label><br>
+                <select id="marital" name="marital">
+                    <option value="">Select status</option>
+                    <option>Single</option>
+                    <option>Married</option>
+                    <option>Divorced</option>
+                    <option>Widowed</option>
+                </select>
+            </div>
+
+            <div class="section-title">
+                <h3>Contact Details</h3>
+            </div>
+
+            <div class="form-group">
+                <label for="email">Email *</label><br>
+                <input type="email" id="email" name="email" required>
+            </div>
+
+            <div class="form-group">
+                <label for="phone">Phone Number *</label><br>
+                <input type="tel" id="phone" name="phone" required>
+            </div>
+
+            <div class="form-group">
+                <label for="address">Address *</label><br>
+                <textarea id="address" name="address" rows="3" required></textarea>
+            </div>
+
+            <div class="section-title">
+                <h3>Educational Background</h3>
+            </div>
+
+            <div class="form-group">
+                <label for="qualification">Highest Qualification *</label><br>
+                <input type="text" id="qualification" name="qualification" required>
+            </div>
+
+            <div class="form-group">
+                <label for="institution">Institution Name *</label><br>
+                <input type="text" id="institution" name="institution" required>
+            </div>
+
+            <div class="form-group">
+                <label for="year">Year of Graduation *</label><br>
+                <input type="number" id="year" name="year" min="1900" max="2099" required>
+            </div>
+
+            <div class="section-title">
+                <h3>Professional Information</h3>
+            </div>
+
+            <div class="form-group">
+                <label for="occupation">Occupation</label><br>
+                <input type="text" id="occupation" name="occupation">
+            </div>
+
+            <div class="form-group">
+                <label for="skills">Skills</label><br>
+                <textarea id="skills" name="skills" rows="3" placeholder="List your skills here..."></textarea>
+            </div>
+
+            <div class="form-group">
+                <label for="experience">Work Experience</label><br>
+                <textarea id="experience" name="experience" rows="3"></textarea>
+            </div>
+            <button type="submit">Submit</button>
+        </form>
+    </div>
+
+</body>
+
+</html>
